@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:requiredSplitTypes="" android:splitTypes="" package="com.anagh.openliquid" platformBuildVersionCode="37" platformBuildVersionName="17">
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.anagh.openliquid" android:versionCode="986" android:versionName="9.8.6" platformBuildVersionCode="37" platformBuildVersionName="17">
     <uses-feature android:name="android.hardware.telephony" android:required="false"/>
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
@@ -62,8 +62,8 @@
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
-                <data android:host="www.luutinhdeveloper.com" android:pathPrefix="/2026/09/experience-future-liquid-glass.html" android:scheme="http"/>
-                <data android:host="www.luutinhdeveloper.com" android:pathPrefix="/2026/09/experience-future-liquid-glass.html" android:scheme="https"/>
+                <data android:host="https://github.com/anagh9090" android:pathPrefix="/2026/09/experience-future-liquid-glass.html" android:scheme="http"/>
+                <data android:host="https://github.com/anagh9090" android:pathPrefix="/2026/09/experience-future-liquid-glass.html" android:scheme="https"/>
             </intent-filter>
         </activity>
         <activity android:configChanges="orientation|screenLayout|screenSize" android:enabled="true" android:exported="true" android:launchMode="singleTask" android:name="com.anagh.openliquid.MainActivity" android:screenOrientation="portrait" android:taskAffinity="com.anagh.openliquid.main" android:theme="@style/TransparentNavigationStatus"/>
@@ -220,7 +220,6 @@
         </receiver>
         <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
         <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
-        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
         <meta-data android:name="com.android.vending.derived.apk.id" android:value="4"/>
     </application>
 </manifest>

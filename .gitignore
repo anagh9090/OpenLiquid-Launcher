@@ -25,3 +25,9 @@ work/apktool_out/original/META-INF/
 work/apktool_out/original/AndroidManifest.xml
 work/*.idsig
 work/*.log
+
+# apktool caches (untracked)
+work/apktool_out/compiled_res/
+work/apktool_out/original/
+work/apktool_out/compiled_res
+work/apktool_out/original
