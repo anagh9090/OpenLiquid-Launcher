@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.anagh.openliquid.internal.editscreen.LinearLayoutRound android:orientation="vertical" android:id="@id/countdown_widget_content" android:padding="@dimen/widget_inner_padding_compact" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/countdown_icon" android:padding="4.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_widget_star_event" />
+            <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+            <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="11.0sp" android:ellipsize="end" android:id="@id/countdown_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/widget_countdown_days_left" android:maxLines="1" app:customFont="semibold" />
+        </LinearLayout>
+        <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="36.0sp" android:ellipsize="end" android:id="@id/countdown_days_number" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="14" android:maxLines="1" app:customFont="semibold" />
+        <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="14.0sp" android:ellipsize="end" android:id="@id/countdown_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/widget_countdown_default_title" android:maxLines="1" app:customFont="semibold" />
+        <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="11.0sp" android:ellipsize="end" android:id="@id/countdown_target_date" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:maxLines="1" />
+    </com.anagh.openliquid.internal.editscreen.LinearLayoutRound>
+    <com.anagh.openliquid.internal.util.DeleteCircleView android:layout_gravity="start|center|top" android:id="@id/icon_delete_widget" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/icon_delete_size" android:layout_height="@dimen/icon_delete_size" android:src="@drawable/delete_button" android:antialias="true" android:scaleX="0.0" android:scaleY="0.0" />
+</merge>

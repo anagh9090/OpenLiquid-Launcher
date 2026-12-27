@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.anagh.openliquid.internal.editscreen.LinearLayoutRound android:orientation="vertical" android:id="@id/other_search_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:backgroundColor="@color/white_30"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/search_web" android:background="@drawable/item_button_state" android:padding="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.anagh.openliquid.internal.util.TextViewCustomFont android:textColor="@color/white" android:gravity="start|center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_web" android:maxLines="1" android:layout_weight="1.0" android:textAlignment="viewStart" app:customFont="light" />
+        <com.anagh.openliquid.internal.util.RoundedImageView android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/new_safari_icon" />
+    </LinearLayout>
+    <View android:background="@color/white_30" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/search_store" android:background="@drawable/item_button_state" android:padding="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.anagh.openliquid.internal.util.TextViewCustomFont android:textColor="@color/white" android:gravity="start|center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_store" android:maxLines="1" android:layout_weight="1.0" android:textAlignment="viewStart" app:customFont="light" />
+        <com.anagh.openliquid.internal.util.RoundedImageView android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/new_store_icon" />
+    </LinearLayout>
+    <View android:background="@color/white_30" android:layout_width="fill_parent" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/search_maps" android:background="@drawable/item_button_state" android:padding="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.anagh.openliquid.internal.util.TextViewCustomFont android:textColor="@color/white" android:gravity="start|center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/search_maps" android:maxLines="1" android:layout_weight="1.0" android:textAlignment="viewStart" app:customFont="light" />
+        <com.anagh.openliquid.internal.util.RoundedImageView android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/ic_search_maps" />
+    </LinearLayout>
+</com.anagh.openliquid.internal.editscreen.LinearLayoutRound>

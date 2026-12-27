@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d התראות חדשות</item>
+        <item quantity="one">התראה חדשה אחת (%d)</item>
+        <item quantity="two">%d התראות חדשות</item>
+        <item quantity="many">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">‏נבחרו %1$d פריטים</item>
+        <item quantity="one">נבחר פריט אחד</item>
+        <item quantity="two">‏נבחרו %1$d פריטים</item>
+        <item quantity="many">‏נבחרו %1$d פריטים</item>
+    </plurals>
+</resources>

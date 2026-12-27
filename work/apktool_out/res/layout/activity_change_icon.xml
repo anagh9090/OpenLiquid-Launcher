@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.anagh.openliquid.internal.util.BlurSourceFrameLayout android:id="@id/blur_source" android:background="@color/white_background" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.anagh.openliquid.internal.util.overscroll.OverScrollLayout android:id="@id/overscroll_layout" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center|top" android:id="@id/list_apps" android:paddingTop="@dimen/custom_action_bar_height" android:paddingBottom="88.0dip" android:focusableInTouchMode="true" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        </com.anagh.openliquid.internal.util.overscroll.OverScrollLayout>
+    </com.anagh.openliquid.internal.util.BlurSourceFrameLayout>
+    <com.anagh.openliquid.internal.util.RealTimeBlurView android:id="@id/blurring_view" android:layout_width="fill_parent" android:layout_height="@dimen/custom_action_bar_height" app:layout_constraintTop_toTopOf="parent" />
+    <include layout="@layout/layout_config_header" />
+    <com.anagh.openliquid.internal.editscreen.SmoothButton android:textSize="@dimen/smooth_dialog_button_text_size" android:textStyle="bold" android:textColor="@color/white" android:id="@id/btn_reset_all" android:layout_width="wrap_content" android:layout_height="@dimen/smooth_dialog_button_height" android:layout_marginBottom="@dimen/smooth_dialog_spacing_large" android:minWidth="@dimen/smooth_dialog_preview_height" android:text="@string/reset_all" android:paddingStart="@dimen/smooth_dialog_padding_top" android:paddingEnd="@dimen/smooth_dialog_padding_top" app:buttonBackgroundColor="@color/smooth_dialog_accent_light" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <LinearLayout android:gravity="center" android:id="@id/progress_layout" android:background="#a8000000" android:focusable="true" android:visibility="gone" android:fitsSystemWindows="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.anagh.openliquid.customui.SpinView android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

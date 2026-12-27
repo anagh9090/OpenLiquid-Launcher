@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient android:startColor="#ffaeaeae" android:endColor="#ffededed" android:angle="90.0" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_contact_new" android:left="0.0dip" android:top="0.0dip" android:right="0.0dip" android:bottom="0.0dip" />
+</layer-list>

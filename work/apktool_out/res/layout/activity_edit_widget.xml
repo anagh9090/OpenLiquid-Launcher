@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_layout" android:background="@color/white_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/blurring_view" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="@dimen/custom_action_bar_height" app:layout_constraintTop_toTopOf="parent" />
+    <include layout="@layout/layout_config_header" />
+    <com.anagh.openliquid.internal.util.overscroll.OverScrollLayout android:id="@id/overscroll_layout" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/blurring_view">
+        <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <LinearLayout android:orientation="vertical" android:id="@id/linear_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true">
+                <TextView android:id="@id/tv_selected_widgets_header" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="0.0dip" android:text="@string/widget_button_text" android:textAllCaps="true" android:layout_marginStart="20.0dip" android:layout_marginEnd="0.0dip" />
+                <View android:id="@id/divider_selected_widgets" android:background="@color/textlight30" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/list_choose" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                <TextView android:id="@id/tv_available_widgets_header" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="0.0dip" android:text="@string/widget_button_text" android:textAllCaps="true" android:layout_marginStart="20.0dip" android:layout_marginEnd="0.0dip" />
+                <View android:id="@id/divider_available_widgets" android:background="@color/textlight30" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" />
+                <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center|top" android:id="@id/list_apps" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </com.anagh.openliquid.internal.util.overscroll.OverScrollLayout>
+    <LinearLayout android:gravity="center" android:id="@id/progress_layout" android:background="#a8000000" android:focusable="true" android:visibility="gone" android:fitsSystemWindows="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/progress" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/ic_ios_spinner" android:scaleType="fitCenter" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

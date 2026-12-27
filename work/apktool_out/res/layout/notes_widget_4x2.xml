@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.anagh.openliquid.internal.editscreen.LinearLayoutRound android:orientation="vertical" android:id="@id/notes_widget_content" android:padding="@dimen/widget_inner_padding_standard" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/notes_header" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/notes_icon" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/ic_widget_note" />
+            <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="15.0sp" android:ellipsize="end" android:id="@id/notes_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/widget_notes_default_title" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="8.0dip" app:customFont="semibold" />
+        </LinearLayout>
+        <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="13.0sp" android:ellipsize="end" android:id="@id/notes_body" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="6.0dip" android:text="@string/widget_notes_default_body" android:maxLines="5" android:layout_weight="1.0" android:lineSpacingMultiplier="1.2" />
+        <LinearLayout android:orientation="vertical" android:id="@id/notes_checklist_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="6.0dip" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/notes_check_row_0" android:layout_width="fill_parent" android:layout_height="26.0dip">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/notes_check_icon_0" android:layout_width="@dimen/widget_notes_checkbox_size" android:layout_height="@dimen/widget_notes_checkbox_size" android:src="@drawable/ic_widget_check" />
+                <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="13.0sp" android:ellipsize="end" android:id="@id/notes_check_text_0" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="8.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/notes_check_row_1" android:layout_width="fill_parent" android:layout_height="26.0dip">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/notes_check_icon_1" android:layout_width="@dimen/widget_notes_checkbox_size" android:layout_height="@dimen/widget_notes_checkbox_size" android:src="@drawable/ic_widget_check" />
+                <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="13.0sp" android:ellipsize="end" android:id="@id/notes_check_text_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="8.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/notes_check_row_2" android:layout_width="fill_parent" android:layout_height="26.0dip">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/notes_check_icon_2" android:layout_width="@dimen/widget_notes_checkbox_size" android:layout_height="@dimen/widget_notes_checkbox_size" android:src="@drawable/ic_widget_check" />
+                <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="13.0sp" android:ellipsize="end" android:id="@id/notes_check_text_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="8.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/notes_check_row_3" android:layout_width="fill_parent" android:layout_height="26.0dip">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/notes_check_icon_3" android:layout_width="@dimen/widget_notes_checkbox_size" android:layout_height="@dimen/widget_notes_checkbox_size" android:src="@drawable/ic_widget_check" />
+                <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="13.0sp" android:ellipsize="end" android:id="@id/notes_check_text_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="8.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.anagh.openliquid.internal.editscreen.LinearLayoutRound>
+    <com.anagh.openliquid.internal.util.DeleteCircleView android:layout_gravity="start|center|top" android:id="@id/icon_delete_widget" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/icon_delete_size" android:layout_height="@dimen/icon_delete_size" android:src="@drawable/delete_button" android:antialias="true" android:scaleX="0.0" android:scaleY="0.0" />
+</merge>

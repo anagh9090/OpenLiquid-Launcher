@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.anagh.openliquid.internal.util.TextViewCustomFont android:textColor="@color/workspace_icon_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/icon_name" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="1" android:shadowColor="#4d000000" android:shadowDx="0.0" android:shadowDy="0.0" android:shadowRadius="15.0" android:elevation="5.0dip" />
+    <com.anagh.openliquid.internal.util.CustomIconView android:id="@id/icon_app" android:layout_width="0.0dip" android:layout_height="0.0dip" android:antialias="true" android:scaleType="fitXY" android:adjustViewBounds="true" />
+    <com.anagh.openliquid.internal.util.DeleteCircleView android:id="@id/icon_delete" android:visibility="gone" android:layout_width="@dimen/icon_delete_size" android:layout_height="@dimen/icon_delete_size" android:src="@drawable/delete_button" android:antialias="true" android:scaleX="0.0" android:scaleY="0.0" />
+    <com.anagh.openliquid.internal.util.BadgeTextView android:textColor="@color/workspace_icon_text_color" android:id="@id/icon_badge" android:visibility="gone" android:layout_width="@dimen/icon_badge_size" android:layout_height="@dimen/icon_badge_size" android:antialias="true" android:minWidth="@dimen/icon_badge_size" android:scaleX="0.0" android:scaleY="0.0" />
+</merge>

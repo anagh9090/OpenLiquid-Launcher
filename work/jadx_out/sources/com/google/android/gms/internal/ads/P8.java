@@ -1,0 +1,8 @@
+package com.google.android.gms.internal.ads;
+
+import android.os.IInterface;
+
+/* loaded from: classes.dex */
+public interface P8 extends IInterface {
+    void n3(J8 j8);
+}

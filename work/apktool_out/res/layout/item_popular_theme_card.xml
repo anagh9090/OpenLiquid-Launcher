@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.anagh.openliquid.themestudio.ui.SmoothClipFrameLayout android:id="@id/pt_card_root" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/pt_card_preview" android:layout_width="fill_parent" android:layout_height="184.0dip" android:scaleType="centerCrop" android:contentDescription="@null" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/pt_card_footer" android:background="@color/pt_card_footer_scrim" android:paddingTop="8.0dip" android:paddingBottom="9.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="52.0dip" android:paddingStart="11.0dip" android:paddingEnd="10.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="6.0dip">
+                <TextView android:textSize="13.5sp" android:textStyle="bold" android:textColor="@color/ts_text_primary" android:ellipsize="end" android:id="@id/pt_card_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/pt_card_applied_row" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip">
+                    <ImageView android:id="@id/pt_card_applied_icon" android:padding="2.0dip" android:layout_width="13.0dip" android:layout_height="13.0dip" android:src="@drawable/ic_widget_check" android:contentDescription="@null" android:layout_marginEnd="4.0dip" app:tint="@color/ts_text_primary" />
+                    <TextView android:textSize="11.0sp" android:textColor="@color/ts_text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/popular_themes_applied" android:includeFontPadding="false" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="11.5sp" android:textStyle="bold" android:textColor="@color/ts_text_primary" android:gravity="center" android:id="@id/pt_card_status_pill" android:layout_width="wrap_content" android:layout_height="24.0dip" android:minWidth="46.0dip" android:includeFontPadding="false" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</com.anagh.openliquid.themestudio.ui.SmoothClipFrameLayout>

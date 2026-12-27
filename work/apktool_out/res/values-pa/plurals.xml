@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d ਨਵੀਆਂ ਸੂਚਨਾਵਾਂ</item>
+        <item quantity="one">%d ਨਵੀਂ ਸੂਚਨਾ</item>
+    </plurals>
+    <plurals name="number_of_items_selected">
+        <item quantity="other">%1$d ਚੁਣੇ ਗਏ</item>
+        <item quantity="zero">%1$d ਚੁਣਿਆ ਗਿਆ</item>
+        <item quantity="one">%1$d ਚੁਣਿਆ ਗਿਆ</item>
+    </plurals>
+</resources>

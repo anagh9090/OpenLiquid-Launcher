@@ -1,0 +1,27 @@
+# Original APK (not part of rebranded work)
+Glass-Launcher_9.8.6_apkcube.apk
+# apktool build caches
+work/apktool_out/compiled_dir/
+work/apktool_out/compiled_res/
+work/apktool_out/build/
+# intermediate unsigned/aligned APKs
+work/*_unsigned*.apk
+work/*_unsigned_aligned.apk
+work/base.apk
+work/classes.dex
+work/res.zip
+work/resources.ap_
+work/apktool_out/base.apk
+work/apktool_out/classes.dex
+# IDE / OS
+.DS_Store
+*.iml
+
+# apktool caches & originals
+work/apktool_out/compiled_res/
+work/apktool_out/compiled_dir/
+work/apktool_out/build/
+work/apktool_out/original/META-INF/
+work/apktool_out/original/AndroidManifest.xml
+work/*.idsig
+work/*.log

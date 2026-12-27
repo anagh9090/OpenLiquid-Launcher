@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:requiredSplitTypes="" android:splitTypes="" package="com.anagh.openliquid" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false"/>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-permission android:name="com.anagh.openliquid.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.anagh.openliquid.permission.WRITE_SETTINGS"/>
+    <permission android:name="com.anagh.openliquid.permission.RECEIVE_LAUNCH_BROADCASTS" android:protectionLevel="signature"/>
+    <permission android:name="com.anagh.openliquid.permission.RECEIVE_FIRST_LOAD_BROADCAST" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.anagh.openliquid.permission.RECEIVE_LAUNCH_BROADCASTS"/>
+    <uses-permission android:name="com.anagh.openliquid.permission.RECEIVE_FIRST_LOAD_BROADCAST"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_HINTS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.BIND_APPWIDGET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <permission android:name="com.anagh.openliquid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.anagh.openliquid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="@bool/enable_backup" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:backupAgent="com.anagh.openliquid.internal.LauncherBackupAgentHelper" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="false" android:fullBackupContent="@xml/backupscheme" android:fullBackupOnly="true" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.anagh.openliquid.LauncherIOSApplication" android:requestLegacyExternalStorage="true" android:restoreAnyVersion="true" android:supportsRtl="true">
+        <activity android:clearTaskOnLaunch="true" android:enabled="false" android:exported="true" android:name="com.anagh.openliquid.activity.FakeLauncher" android:noHistory="true" android:theme="@style/Theme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.anagh.openliquid.activity.SplashActivity" android:taskAffinity="com.anagh.openliquid.main" android:theme="@style/SplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="www.luutinhdeveloper.com" android:pathPrefix="/2026/09/experience-future-liquid-glass.html" android:scheme="http"/>
+                <data android:host="www.luutinhdeveloper.com" android:pathPrefix="/2026/09/experience-future-liquid-glass.html" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:enabled="true" android:exported="true" android:launchMode="singleTask" android:name="com.anagh.openliquid.MainActivity" android:screenOrientation="portrait" android:taskAffinity="com.anagh.openliquid.main" android:theme="@style/TransparentNavigationStatus"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.anagh.openliquid.activity.WeatherConfigActivity" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.BlurConfigActivity" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.LiquidGlassConfigActivity" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="fontScale|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.anagh.openliquid.themestudio.ThemeStudioActivity" android:screenOrientation="portrait" android:theme="@style/ThemeStudioTheme"/>
+        <activity android:configChanges="fontScale|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.anagh.openliquid.themestudio.PopularThemesActivity" android:screenOrientation="portrait" android:theme="@style/ThemeStudioTheme"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="true" android:label="@string/pick_wallpaper" android:name="com.anagh.openliquid.activity.WallpaperActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black">
+            <intent-filter>
+                <action android:name="android.intent.action.SET_WALLPAPER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.HiddenAppsActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black" android:windowSoftInputMode="adjustPan|stateUnchanged"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.ProtectAppsActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.IconChangeActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.cropper.CropImageActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.LabelChangeActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.AppsLibraryCategoryActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.EditWidgetActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.ConfigDockActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.UtilitiesActivity" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.StatusBarAndNotificationActivity" android:process=":ios_launcher" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.anagh.openliquid.activity.AnimationsActivity" android:process=":ios_launcher" android:screenOrientation="portrait" android:theme="@style/TransparentNavigationStatus_Black"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="true" android:name="com.anagh.wallpaper.activity.LiveWallpaperActivity" android:process=":ios_launcher" android:screenOrientation="portrait" android:theme="@style/ActivityLiveWallpaper"/>
+        <activity android:autoRemoveFromRecents="true" android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:label="@string/settings_button_text" android:name="com.anagh.openliquid.internal.SettingsActivity" android:screenOrientation="portrait"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation" android:exported="true" android:icon="@drawable/new_weather_icon" android:label="@string/weather" android:launchMode="singleTask" android:name="com.anagh.weather.WeatherActivity" android:screenOrientation="portrait" android:taskAffinity="com.anagh.weather.task" android:theme="@style/WeatherActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.anagh.weather.WeatherCitiesActivity" android:screenOrientation="portrait" android:theme="@style/WeatherTheme"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="fontScale|keyboard|keyboardHidden|layoutDirection|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.anagh.openliquid.activity.RatingActivity" android:theme="@style/TransparentActivity" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:enabled="true" android:exported="true" android:launchMode="singleTask" android:name="com.anagh.openliquid.internal.ioslauncher.IOSLauncher" android:process=":ios_launcher" android:resumeWhilePausing="true" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="" android:theme="@style/Theme" android:windowSoftInputMode="adjustNothing">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.MONKEY"/>
+                <category android:name="android.intent.category.LAUNCHER_APP"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:name="com.anagh.openliquid.internal.InstallShortcutReceiver" android:permission="com.android.launcher.permission.INSTALL_SHORTCUT" android:process=":ios_launcher">
+            <intent-filter>
+                <action android:name="com.android.launcher.action.INSTALL_SHORTCUT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.anagh.openliquid.internal.StartupReceiver" android:process=":ios_launcher">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="android.intent.action.REBOOT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.anagh.openliquid.receiver.UpdateReceiver" android:process=":ios_launcher">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.anagh.openliquid.settings" android:exported="true" android:initOrder="1000" android:name="com.anagh.openliquid.internal.LauncherProvider" android:process=":ios_launcher" android:readPermission="com.anagh.openliquid.permission.READ_SETTINGS" android:writePermission="com.anagh.openliquid.permission.WRITE_SETTINGS"/>
+        <meta-data android:name="android.nfc.disable_beam_default" android:value="true"/>
+        <service android:enabled="true" android:exported="false" android:name="com.anagh.openliquid.notification.NotificationListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" android:process=":ios_launcher">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:label="@string/wallpaper_button_text" android:name="com.anagh.wallpaper.livewallpaper.LiveWallpaperService" android:permission="android.permission.BIND_WALLPAPER" android:process=":ios_launcher">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+        </service>
+        <meta-data android:name="com.google.android.gms.ads.AD_MANAGER_APP" android:value="true"/>
+        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="@string/ad_app_id"/>
+        <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING" android:value="true"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.google.android.gms.ads.AdActivity" android:theme="@android:style/Theme.Translucent"/>
+        <provider android:authorities="com.anagh.openliquid.mobileadsinitprovider" android:exported="false" android:initOrder="100" android:name="com.google.android.gms.ads.MobileAdsInitProvider"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.ads.AdService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" android:exported="false" android:name="com.google.android.gms.ads.OutOfContextTestingActivity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.google.android.gms.ads.NotificationHandlerActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <property android:name="android.adservices.AD_SERVICES_CONFIG" android:resource="@xml/gma_ad_services_config"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <provider android:authorities="com.anagh.openliquid.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="4"/>
+    </application>
+</manifest>

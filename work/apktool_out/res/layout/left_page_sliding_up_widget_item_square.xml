@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.anagh.openliquid.internal.util.RoundedImageView android:id="@id/left_page_sliding_up_widget_item_image" android:layout_width="fill_parent" android:layout_height="0.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" android:contentDescription="@string/add_widget" app:layout_constraintDimensionRatio="h, 1:1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.anagh.openliquid.internal.util.TextViewCustomFont android:textSize="12.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/left_page_sliding_up_widget_item_text" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/left_page_sliding_up_widget_item_image" />
+</androidx.constraintlayout.widget.ConstraintLayout>

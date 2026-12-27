@@ -1,0 +1,10 @@
+package v;
+
+/* loaded from: classes.dex */
+public interface m {
+    boolean a();
+
+    float b();
+
+    float getInterpolation(float f6);
+}

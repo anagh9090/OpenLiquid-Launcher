@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:contentDescription="@string/wallpaper_add_from_gallery"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.anagh.openliquid.wallpaper.SmoothFrameLayout android:id="@id/smooth_add_container" android:layout_width="fill_parent" android:layout_height="0.0dip" android:foreground="?selectableItemBackground" app:layout_constraintDimensionRatio="h,9:16" app:layout_constraintTop_toTopOf="parent" app:smoothCornerRadius="@dimen/wallpaper_item_corner_radius" app:smoothDashGap="@dimen/wallpaper_add_dash_gap" app:smoothDashWidth="@dimen/wallpaper_add_dash_width" app:smoothFillColor="@color/wallpaper_add_fill_light" app:smoothStrokeColor="@color/wallpaper_add_stroke_light" app:smoothStrokeWidth="@dimen/wallpaper_add_stroke_width">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/iv_wallpaper_add_icon" android:layout_width="@dimen/wallpaper_add_icon_size" android:layout_height="@dimen/wallpaper_add_icon_size" android:src="@drawable/ic_wallpaper_add_plus" android:scaleType="fitCenter" android:importantForAccessibility="no" app:tint="@color/wallpaper_add_icon_light" />
+    </com.anagh.openliquid.wallpaper.SmoothFrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

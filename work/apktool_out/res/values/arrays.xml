@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="apps_library_category">
+        <item>@string/game</item>
+        <item>@string/audio</item>
+        <item>@string/video</item>
+        <item>@string/image</item>
+        <item>@string/social</item>
+        <item>@string/news</item>
+        <item>@string/maps</item>
+        <item>@string/productivity</item>
+        <item>@string/other</item>
+    </string-array>
+    <string-array name="auto_refresh_entry">
+        <item>@string/every_hour</item>
+        <item>@string/every_3_hour</item>
+        <item>@string/every_6_hour</item>
+        <item>@string/every_9_hour</item>
+        <item>@string/every_12_hour</item>
+    </string-array>
+    <string-array name="auto_refresh_value">
+        <item>1</item>
+        <item>3</item>
+        <item>6</item>
+        <item>9</item>
+        <item>12</item>
+    </string-array>
+    <array name="customize_tint_spectrum">
+        <item>#ffd7404c</item>
+        <item>#ffe27a37</item>
+        <item>#ffe0aa44</item>
+        <item>#ff62bd46</item>
+        <item>#ff31bdae</item>
+        <item>#ff2c90e7</item>
+        <item>#ff4157db</item>
+        <item>#ff8c3ce2</item>
+        <item>#ffd92073</item>
+        <item>#ffcc0c1b</item>
+    </array>
+    <array name="digital_clock_palette_colors">
+        <item>#00000000</item>
+        <item>#ffffffff</item>
+        <item>#ff1c1c1e</item>
+        <item>#ffff3b30</item>
+        <item>#ffff9500</item>
+        <item>#ffffcc00</item>
+        <item>#ff34c759</item>
+        <item>#ff00c7be</item>
+        <item>#ff30b0c7</item>
+        <item>#ff007aff</item>
+        <item>#ff5856d6</item>
+        <item>#ffaf52de</item>
+        <item>#ffff2d55</item>
+        <item>#ff0f172a</item>
+        <item>#fffff5c0</item>
+        <item>#ff8e8e93</item>
+    </array>
+    <string-array name="image_urls">
+        <item>https://github.com/anagh9090/0.JPEG</item>
+        <item>https://github.com/anagh9090/1.JPEG</item>
+        <item>https://github.com/anagh9090/2.JPEG</item>
+        <item>https://github.com/anagh9090/3.JPEG</item>
+        <item>https://github.com/anagh9090/4.JPEG</item>
+        <item>https://github.com/anagh9090/5.JPEG</item>
+        <item>https://github.com/anagh9090/6.JPEG</item>
+        <item>https://github.com/anagh9090/7.JPEG</item>
+        <item>https://github.com/anagh9090/8.JPEG</item>
+        <item>https://github.com/anagh9090/9.JPEG</item>
+        <item>https://github.com/anagh9090/10.JPEG</item>
+        <item>https://github.com/anagh9090/11.JPEG</item>
+        <item>https://github.com/anagh9090/12.JPEG</item>
+        <item>https://github.com/anagh9090/13.JPEG</item>
+        <item>https://github.com/anagh9090/14.JPEG</item>
+        <item>https://github.com/anagh9090/15.JPEG</item>
+        <item>https://github.com/anagh9090/16.JPEG</item>
+        <item>https://github.com/anagh9090/17.JPEG</item>
+        <item>https://github.com/anagh9090/18.JPEG</item>
+        <item>https://github.com/anagh9090/19.JPEG</item>
+        <item>https://github.com/anagh9090/20.JPEG</item>
+        <item>https://github.com/anagh9090/21.JPEG</item>
+        <item>https://github.com/anagh9090/22.JPEG</item>
+        <item>https://github.com/anagh9090/23.JPEG</item>
+        <item>https://github.com/anagh9090/24.JPEG</item>
+        <item>https://github.com/anagh9090/25.JPEG</item>
+        <item>https://github.com/anagh9090/26.JPEG</item>
+        <item>https://github.com/anagh9090/27.JPEG</item>
+        <item>https://github.com/anagh9090/28.JPEG</item>
+        <item>https://github.com/anagh9090/29.JPEG</item>
+        <item>https://github.com/anagh9090/30.JPEG</item>
+        <item>https://github.com/anagh9090/31.JPEG</item>
+        <item>https://github.com/anagh9090/32.JPEG</item>
+        <item>https://github.com/anagh9090/33.JPEG</item>
+        <item>https://github.com/anagh9090/34.JPEG</item>
+        <item>https://github.com/anagh9090/35.JPEG</item>
+        <item>https://github.com/anagh9090/36.JPEG</item>
+        <item>https://github.com/anagh9090/37.JPEG</item>
+        <item>https://github.com/anagh9090/38.JPEG</item>
+        <item>https://github.com/anagh9090/39.JPEG</item>
+        <item>https://github.com/anagh9090/40.JPEG</item>
+        <item>https://github.com/anagh9090/41.JPEG</item>
+        <item>https://github.com/anagh9090/42.JPEG</item>
+        <item>https://github.com/anagh9090/43.JPEG</item>
+        <item>https://github.com/anagh9090/44.JPEG</item>
+        <item>https://github.com/anagh9090/45.JPEG</item>
+        <item>https://github.com/anagh9090/46.JPEG</item>
+        <item>https://github.com/anagh9090/47.JPEG</item>
+        <item>https://github.com/anagh9090/48.JPEG</item>
+        <item>https://github.com/anagh9090/49.JPEG</item>
+        <item>https://github.com/anagh9090/50.JPEG</item>
+    </string-array>
+    <array name="launch_broadcast_targets" />
+    <array name="material_colors">
+        <item>#ffe33f0d</item>
+        <item>#ffff7300</item>
+        <item>#ffe6b00f</item>
+        <item>#ff5cc819</item>
+        <item>#ff0fd3bc</item>
+        <item>#ff182dc5</item>
+        <item>#ff6026b3</item>
+        <item>#ffc31388</item>
+        <item>#ffe10e0e</item>
+    </array>
+    <array name="theme_studio_vivid_color_spectrum">
+        <item>#ffffffff</item>
+        <item>#ffff3b30</item>
+        <item>#ffff9500</item>
+        <item>#ffffea00</item>
+        <item>#ff34e85b</item>
+        <item>#ff00f0d4</item>
+        <item>#ff00b8ff</item>
+        <item>#ff4b6bff</item>
+        <item>#ffb44cff</item>
+        <item>#ffff2e93</item>
+        <item>#ff000000</item>
+    </array>
+    <string-array name="unit_entry">
+        <item>°C</item>
+        <item>°F</item>
+    </string-array>
+    <string-array name="unit_value">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="which_wallpaper_options">
+        <item>@string/which_wallpaper_option_home_screen</item>
+        <item>@string/which_wallpaper_option_lock_screen</item>
+        <item>@string/which_wallpaper_option_home_screen_and_lock_screen</item>
+    </string-array>
+</resources>

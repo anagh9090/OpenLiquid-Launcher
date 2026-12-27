@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.anagh.openliquid.internal.util.RoundedImageView android:layout_gravity="center" android:id="@id/picture_widget_content" android:background="@drawable/round_rect_widget_white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <com.anagh.openliquid.internal.util.DeleteCircleView android:layout_gravity="start|center|top" android:id="@id/icon_delete_widget" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/icon_delete_size" android:layout_height="@dimen/icon_delete_size" android:src="@drawable/delete_button" android:antialias="true" android:scaleX="0.0" android:scaleY="0.0" />
+</merge>

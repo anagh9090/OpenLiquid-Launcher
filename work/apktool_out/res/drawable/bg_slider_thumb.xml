@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:enterFadeDuration="150" android:exitFadeDuration="150"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item android:left="2.0dip" android:top="2.0dip" android:right="2.0dip" android:bottom="2.0dip">
+                <shape android:shape="rectangle">
+                    <corners android:radius="14.0dip" />
+                    <solid android:color="#28000000" />
+                </shape>
+            </item>
+            <item android:left="1.0dip" android:top="1.0dip" android:right="1.0dip" android:bottom="1.0dip">
+                <shape android:shape="rectangle">
+                    <size android:height="25.0dip" android:width="40.0dip" />
+                    <corners android:radius="20.0dip" />
+                    <solid android:color="#fff2f2f7" />
+                    <stroke android:width="0.5dip" android:color="#33000000" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item android:left="2.0dip" android:top="2.0dip" android:right="2.0dip" android:bottom="2.0dip">
+                <shape android:shape="rectangle">
+                    <corners android:radius="14.0dip" />
+                    <solid android:color="#18000000" />
+                </shape>
+            </item>
+            <item android:left="1.0dip" android:top="1.0dip" android:right="1.0dip" android:bottom="1.0dip">
+                <shape android:shape="rectangle">
+                    <size android:height="25.0dip" android:width="40.0dip" />
+                    <corners android:radius="20.0dip" />
+                    <solid android:color="#ffffffff" />
+                    <stroke android:width="0.5dip" android:color="#1f000000" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

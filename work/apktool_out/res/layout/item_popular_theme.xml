@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.anagh.openliquid.themestudio.ui.SmoothClipFrameLayout android:id="@id/ts_theme_card" android:focusable="true" android:clickable="true" android:layout_width="@dimen/ts_popular_thumb_size" android:layout_height="@dimen/ts_popular_thumb_size" android:layout_marginEnd="@dimen/ts_popular_gap"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ts_theme_thumb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <ImageView android:layout_gravity="end|bottom|center" android:id="@id/ts_theme_check" android:padding="3.0dip" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_margin="4.0dip" android:src="@drawable/ic_widget_check" android:contentDescription="@null" app:tint="@color/ts_check_blue" />
+</com.anagh.openliquid.themestudio.ui.SmoothClipFrameLayout>
