@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.anagh.openliquid" android:versionCode="986" android:versionName="9.8.6" platformBuildVersionCode="37" platformBuildVersionName="17">
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="com.anagh.openliquid" android:minSdkVersion="21" android:targetSdkVersion="37" android:versionCode="986" android:versionName="9.8.6" platformBuildVersionCode="37" platformBuildVersionName="17">
     <uses-feature android:name="android.hardware.telephony" android:required="false"/>
     <uses-feature android:name="android.hardware.camera" android:required="false"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
