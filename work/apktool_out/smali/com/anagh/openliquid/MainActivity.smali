@@ -3753,9 +3753,11 @@
     .line 1
     invoke-super {p0, p1}, Lcom/anagh/openliquid/activity/BaseActivity;->onCreate(Landroid/os/Bundle;)V
 
+    .line 1
+    invoke-static {p0}, Lcom/anagh/openliquid/WallpaperPrompt;->show(Landroid/app/Activity;)V
+
     .line 2
     .line 3
-    .line 4
     :try_start_0
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
